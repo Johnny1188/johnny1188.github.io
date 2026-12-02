@@ -17,14 +17,17 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: Machine Learning Researcher & Engineer
+role: Member of Technical Staff
+# role: Machine Learning Researcher & Engineer
 # role: CS Master's Student & Research Data Science Intern
 
 
 # Organizations/Affiliations to show in About widget
 organizations:
-    - name: MSc, EPFL (2026)
-      url: https://www.epfl.ch/en/
+    - name: Cohere
+      url: https://cohere.com/
+    # - name: MSc, EPFL (2026)
+    #   url: https://www.epfl.ch/en/
     # - name: Swiss Federal Institute of Technology in Lausanne (EPFL)
     #   url: https://www.epfl.ch/en/
 
@@ -33,13 +36,13 @@ organizations:
 # bio: My research interests include reinforcement learning, data-driven control, meta-learning, and self-modeling.
 # bio: I am a master's student in computer science at EPFL, and a research assistant at the MLBio Lab. I am interested in representation learning, (mechanistic) interpretability, meta-learning, reasoning, test-time training, and machine consciousness.
 # bio: I am a master's student in computer science at EPFL and a research data science intern at AXA GO in Paris. My interests include mechanistic interpretability, language models, deep learning theory, and connections between AI and cognitive neuroscience.
-bio: "I recently completed an MSc in computer science at EPFL and a research data science role at AXA GO in Paris, studying the development of inductive reasoning in language model pre-training. I'm currently a research assistant with Prof. Ufuk Topcu at UT Austin."
+bio: "I recently completed an MSc in computer science at EPFL and a research data science role at AXA GO in Paris, studying the development of inductive reasoning in language model pre-training. I'm currently a Member of Technical Staff at Cohere."
 
 # Interests to show in About widget
 interests:
     - Language models
-    - Learning dynamics
     - Training data and generalization
+    - Learning dynamics
     - (Mechanistic) interpretability
     - AI safety and reliability
     # - Connections between AI and cognitive neuroscience
@@ -148,7 +151,7 @@ highlight_name: true
 
 <!-- My name is Jan, I am a master's student in computer science at **EPFL** and a research assistant at the [Autonomous Systems Group](https://autonomy.oden.utexas.edu/Groups/autonomous-systems-group) at the **University of Texas at Austin**, where I work on Large Language Models (LLMs) in strategy games. -->
 
-I recently completed an MSc in computer science at **EPFL**, where my thesis studied how inductive reasoning develops during language model pre-training. I am now a research assistant with Prof. Ufuk Topcu at **UT Austin**.
+I recently completed an MSc in computer science at **EPFL**, where my thesis studied how inductive reasoning develops during language model pre-training. I am now a **Member of Technical Staff** at **Cohere**.
 
 <!-- Additionally, I conduct research on world models for reinforcement learning agents at the [Biorobotics Laboratory](https://www.epfl.ch/labs/biorob/). -->
 
