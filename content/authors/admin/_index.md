@@ -36,7 +36,9 @@ organizations:
 # bio: My research interests include reinforcement learning, data-driven control, meta-learning, and self-modeling.
 # bio: I am a master's student in computer science at EPFL, and a research assistant at the MLBio Lab. I am interested in representation learning, (mechanistic) interpretability, meta-learning, reasoning, test-time training, and machine consciousness.
 # bio: I am a master's student in computer science at EPFL and a research data science intern at AXA GO in Paris. My interests include mechanistic interpretability, language models, deep learning theory, and connections between AI and cognitive neuroscience.
-bio: "I recently completed an MSc in computer science at EPFL and a research data science role at AXA GO in Paris, studying the development of inductive reasoning in language model pre-training. I'm currently a Member of Technical Staff at Cohere."
+# bio: "I completed an MSc in computer science at EPFL and a research data science role at AXA GO in Paris, studying the development of inductive reasoning in language model pre-training. I'm currently a Member of Technical Staff at Cohere."
+bio: "I'm a Member of Technical Staff at Cohere. Previously, I did an MSc in computer science at EPFL and worked as a research data scientist at AXA GO in Paris, where I studied how inductive reasoning develops during language model pre-training."
+
 
 # Interests to show in About widget
 interests:
@@ -151,7 +153,9 @@ highlight_name: true
 
 <!-- My name is Jan, I am a master's student in computer science at **EPFL** and a research assistant at the [Autonomous Systems Group](https://autonomy.oden.utexas.edu/Groups/autonomous-systems-group) at the **University of Texas at Austin**, where I work on Large Language Models (LLMs) in strategy games. -->
 
-I recently completed an MSc in computer science at **EPFL**, where my thesis studied how inductive reasoning develops during language model pre-training. I am now a **Member of Technical Staff** at **Cohere**.
+<!-- I recently completed an MSc in computer science at **EPFL**, where my thesis studied how inductive reasoning develops during language model pre-training. I am now a **Member of Technical Staff** at **Cohere**. -->
+
+I'm a **Member of Technical Staff** at **Cohere**. Previously, I did an MSc in computer science at **EPFL** and worked as a research data scientist at AXA GO in Paris, where I studied how inductive reasoning develops during language model pre-training.
 
 <!-- Additionally, I conduct research on world models for reinforcement learning agents at the [Biorobotics Laboratory](https://www.epfl.ch/labs/biorob/). -->
 
