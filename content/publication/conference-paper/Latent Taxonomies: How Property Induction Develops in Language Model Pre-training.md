@@ -19,7 +19,7 @@ authors:
 #   - "Equal contribution"
 
 date: "2026-10-11T00:00:00Z"
-doi: "10.48550/arXiv.2610.15836"
+# doi: "10.48550/arXiv.2610.15836"
 
 # Schedule page publish date (NOT publication"s date).
 publishDate: "2026-10-11T00:00:00Z"
@@ -27,13 +27,15 @@ publishDate: "2026-10-11T00:00:00Z"
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
 # Enter a publication type from the CSL standard.
-publication_types: ["Preprint"]
+publication_types: ["Accepted"]
 
 # Publication name and optional abbreviated publication name.
-publication: "*ArXiv (under review)*"
+# publication: "*ArXiv (under review)*"
+publication: "*International Conference on Learning Representations (**ICLR 2027**)*"
+
 # publication_short: ""
 
-abstract: "When told that robins have sesamoid bones, people are far more prone to extend the property to sparrows than to whales. This behavior, called category-based property induction, is well documented in humans, but whether and how it develops in language models trained only to predict the next token is unclear. To shed light on this, we construct a hierarchical taxonomy of synthetic entities grouped by the properties they share. We then inject facts from this latent taxonomy into the continued pre-training of Pythia and OLMo 2 models from 70M to 7B parameters, and track the development of inductive behaviors. We find that taxonomically aligned induction emerges from next-token prediction alone: a property learned for one entity transfers more strongly within its taxonomic category than across categories. Internally, entities that share a deeper category become more similar in activation space, and clustering recovers the full taxonomic tree from entity representations. Contrary to the usual expectation that scale helps, we find that induction weakens with model size when the data budget is fixed, suggesting that larger models memorize individual facts rather than compress them into shared structure. Induction also strengthens with more pre-training before the taxonomy injection, transfers to novel in-context properties, and can be overridden by a latent taxonomy implied by the prompt. Together, these results show that a model's inductive generalization reflects the latent organization of its training data, with implications for data curation and for predicting how far a learned fact will spread."
+abstract: "When told that robins have sesamoid bones, people are far more prone to extend the property to sparrows than to whales. This behavior, called category-based property induction, is well documented in humans, but whether and how it develops in language models trained only to predict the next token is unclear. To shed light on this, we construct a hierarchical taxonomy of synthetic entities grouped by the properties they share. We then inject facts from this latent taxonomy into the continued pre-training of Pythia and OLMo 2 models from 70M to 7B parameters, and track the development of inductive behaviors. We find that taxonomically aligned induction emerges from next-token prediction alone: a property learned for one entity transfers more strongly within its taxonomic category than across categories. Internally, entities that share a deeper category become more similar in activation space, and clustering can recover the full taxonomic tree from entity representations. Contrary to the usual expectation that scale helps, we find that induction weakens with model size under a fixed and limited data budget, suggesting that larger models memorize individual facts rather than compress them into shared structure in this regime. Induction also strengthens with more pre-training before the taxonomy injection, transfers to novel in-context properties, and can be overridden by a latent taxonomy implied by the prompt. Together, these results show that a model's inductive generalization reflects the latent organization of its training data, with implications for data curation and for predicting how far a learned fact will spread."
 
 # Summary. An optional shortened abstract.
 # summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
@@ -48,7 +50,15 @@ abstract: "When told that robins have sesamoid bones, people are far more prone 
 # - name: Custom Link
 #   url: http://example.org
 
-url_pdf: "https://arxiv.org/abs/2610.15836v1"
+links:
+- name: PDF
+  url: https://arxiv.org/abs/2610.15836v1
+# - name: Poster
+#   url: https://neurips.cc/virtual/2025/poster/117726
+- name: OpenReview
+  url: https://openreview.net/forum?id=m5TLPK0U7O
+
+# url_pdf: "https://arxiv.org/abs/2610.15836v1"
 # url_code: "https://github.com/HugoBlox/hugo-blox-builder"
 # url_dataset: "https://github.com/HugoBlox/hugo-blox-builder"
 # url_poster: ""
